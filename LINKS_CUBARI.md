@@ -1,6 +1,6 @@
 # 📚 Links de Mangás (Cubari / Komikku / Kototoro)
 
-> Última atualização: `2026-12-17 11:46:11` | Total de mangás: **39**
+> Última atualização: `2026-12-17 13:28:51` | Total de mangás: **42**
 
 Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari** do Komikku/Kototoro.
 
@@ -21,6 +21,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### Banging My Way Through Sexpedia (29 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/banging-my-way-through-sexpedia_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2JhbmdpbmctbXktd2F5LXRocm91Z2gtc2V4cGVkaWFfdGVsZWdyYW0uanNvbg==/)
+
+### Campus Confessions (40 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/campus-confessions_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NhbXB1cy1jb25mZXNzaW9uc190ZWxlZ3JhbS5qc29u/)
 
 ### College Grades Skyrocketing (Uncensored) (71 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/college-grades-skyrocketing-uncensored_telegram.json`
@@ -74,6 +78,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/love-lust-joy_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2xvdmUtbHVzdC1qb3lfdGVsZWdyYW0uanNvbg==/)
 
+### Magical Girl Wife (38 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/magical-girl-wife_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21hZ2ljYWwtZ2lybC13aWZlX3RlbGVncmFtLmpzb24=/)
+
 ### MILF Hunting In Another World (159 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/milf-hunting-in-another-world_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbGYtaHVudGluZy1pbi1hbm90aGVyLXdvcmxkX3RlbGVncmFtLmpzb24=/)
@@ -93,6 +101,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### My Ideal Type is My Friend’s Mom (23 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/my-ideal-type-is-my-friends-mom_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL215LWlkZWFsLXR5cGUtaXMtbXktZnJpZW5kcy1tb21fdGVsZWdyYW0uanNvbg==/)
+
+### My Lewd College Friends (75 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/my-lewd-college-friends_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL215LWxld2QtY29sbGVnZS1mcmllbmRzX3RlbGVncmFtLmpzb24=/)
 
 ### New Town Massage (39 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/new-town-massage_telegram.json`
