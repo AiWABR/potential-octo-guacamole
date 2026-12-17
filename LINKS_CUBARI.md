@@ -1,6 +1,6 @@
 # 📚 Links de Mangás (Cubari / Komikku / Kototoro)
 
-> Última atualização: `2026-12-17 14:51:39` | Total de mangás: **46**
+> Última atualização: `2026-12-17 23:40:48` | Total de mangás: **49**
 
 Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari** do Komikku/Kototoro.
 
@@ -38,6 +38,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/college-grades-skyrocketing-uncensored_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NvbGxlZ2UtZ3JhZGVzLXNreXJvY2tldGluZy11bmNlbnNvcmVkX3RlbGVncmFtLmpzb24=/)
 
+### Dirty Talk (82 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/dirty-talk_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2RpcnR5LXRhbGtfdGVsZWdyYW0uanNvbg==/)
+
 ### Doctor’s Orders (16 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/doctors-orders_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2RvY3RvcnMtb3JkZXJzX3RlbGVncmFtLmpzb24=/)
@@ -57,6 +61,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### Get Out! (22 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/get-out_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dldC1vdXRfdGVsZWdyYW0uanNvbg==/)
+
+### Glorious Homecoming (80 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/glorious-homecoming_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dsb3Jpb3VzLWhvbWVjb21pbmdfdGVsZWdyYW0uanNvbg==/)
 
 ### How to Make Love in a Fantasy World (77 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/how-to-make-love-in-a-fantasy-world_telegram.json`
@@ -97,6 +105,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### Magical Girl Wife (38 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/magical-girl-wife_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21hZ2ljYWwtZ2lybC13aWZlX3RlbGVncmFtLmpzb24=/)
+
+### MILF Exchange Plan (101 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/milf-exchange-plan_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbGYtZXhjaGFuZ2UtcGxhbl90ZWxlZ3JhbS5qc29u/)
 
 ### MILF Hunting In Another World (159 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/milf-hunting-in-another-world_telegram.json`
