@@ -1,6 +1,6 @@
 # 📚 Links de Mangás (Cubari / Komikku / Kototoro)
 
-> Última atualização: `2026-12-17 09:06:52` | Total de mangás: **36**
+> Última atualização: `2026-12-17 11:46:11` | Total de mangás: **39**
 
 Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari** do Komikku/Kototoro.
 
@@ -25,6 +25,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### College Grades Skyrocketing (Uncensored) (71 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/college-grades-skyrocketing-uncensored_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NvbGxlZ2UtZ3JhZGVzLXNreXJvY2tldGluZy11bmNlbnNvcmVkX3RlbGVncmFtLmpzb24=/)
+
+### Doctor’s Orders (16 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/doctors-orders_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2RvY3RvcnMtb3JkZXJzX3RlbGVncmFtLmpzb24=/)
 
 ### Ero: The Princess Submits (49 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/ero-the-princess-submits_telegram.json`
@@ -66,6 +70,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/love-quest_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2xvdmUtcXVlc3RfdGVsZWdyYW0uanNvbg==/)
 
+### Love, Lust, & Joy (71 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/love-lust-joy_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2xvdmUtbHVzdC1qb3lfdGVsZWdyYW0uanNvbg==/)
+
 ### MILF Hunting In Another World (159 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/milf-hunting-in-another-world_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbGYtaHVudGluZy1pbi1hbm90aGVyLXdvcmxkX3RlbGVncmFtLmpzb24=/)
@@ -93,6 +101,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### Not Interested (74 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/not-interested_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL25vdC1pbnRlcmVzdGVkX3RlbGVncmFtLmpzb24=/)
+
+### Not Sober (Uncensored) (32 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/not-sober-uncensored_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL25vdC1zb2Jlci11bmNlbnNvcmVkX3RlbGVncmFtLmpzb24=/)
 
 ### Oh’Hara (20 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/ohhara_telegram.json`
