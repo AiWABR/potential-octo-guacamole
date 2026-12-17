@@ -1,0 +1,151 @@
+# 📚 Links de Mangás (Cubari / Komikku / Kototoro)
+
+> Última atualização: `2026-12-17 09:06:52` | Total de mangás: **36**
+
+Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari** do Komikku/Kototoro.
+
+---
+
+### Affair Agency (30 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/affair-agency_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2FmZmFpci1hZ2VuY3lfdGVsZWdyYW0uanNvbg==/)
+
+### Ahjumma’s Secret Employment (11 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/ahjummas-secret-employment_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2FoanVtbWFzLXNlY3JldC1lbXBsb3ltZW50X3RlbGVncmFtLmpzb24=/)
+
+### As Written In the Lewd Notebook (19 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/as-written-in-the-lewd-notebook_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2FzLXdyaXR0ZW4taW4tdGhlLWxld2Qtbm90ZWJvb2tfdGVsZWdyYW0uanNvbg==/)
+
+### Banging My Way Through Sexpedia (29 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/banging-my-way-through-sexpedia_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2JhbmdpbmctbXktd2F5LXRocm91Z2gtc2V4cGVkaWFfdGVsZWdyYW0uanNvbg==/)
+
+### College Grades Skyrocketing (Uncensored) (71 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/college-grades-skyrocketing-uncensored_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NvbGxlZ2UtZ3JhZGVzLXNreXJvY2tldGluZy11bmNlbnNvcmVkX3RlbGVncmFtLmpzb24=/)
+
+### Ero: The Princess Submits (49 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/ero-the-princess-submits_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2Vyby10aGUtcHJpbmNlc3Mtc3VibWl0c190ZWxlZ3JhbS5qc29u/)
+
+### First-Class Seat to the Abyss (14 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/first-class-seat-to-the-abyss_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2ZpcnN0LWNsYXNzLXNlYXQtdG8tdGhlLWFieXNzX3RlbGVncmFtLmpzb24=/)
+
+### Gear that’s Way Too Good (26 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/gear-thats-way-too-good_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dlYXItdGhhdHMtd2F5LXRvby1nb29kX3RlbGVncmFtLmpzb24=/)
+
+### How to Make Love in a Fantasy World (77 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/how-to-make-love-in-a-fantasy-world_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2hvdy10by1tYWtlLWxvdmUtaW4tYS1mYW50YXN5LXdvcmxkX3RlbGVncmFtLmpzb24=/)
+
+### I Became an Apartment Security Manager (73 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/i-became-an-apartment-security-manager_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2ktYmVjYW1lLWFuLWFwYXJ0bWVudC1zZWN1cml0eS1tYW5hZ2VyX3RlbGVncmFtLmpzb24=/)
+
+### I Possessed the Body of a Delinquent Girl (20 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/i-possessed-the-body-of-a-delinquent-girl_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2ktcG9zc2Vzc2VkLXRoZS1ib2R5LW9mLWEtZGVsaW5xdWVudC1naXJsX3RlbGVncmFtLmpzb24=/)
+
+### I’m the Only Guy at the Massage Shop (41 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/im-the-only-guy-at-the-massage-shop_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2ltLXRoZS1vbmx5LWd1eS1hdC10aGUtbWFzc2FnZS1zaG9wX3RlbGVncmFtLmpzb24=/)
+
+### KinkFolder.ZIP (40 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/kinkfolderzip_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2tpbmtmb2xkZXJ6aXBfdGVsZWdyYW0uanNvbg==/)
+
+### Love and Risk (22 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/love-and-risk_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2xvdmUtYW5kLXJpc2tfdGVsZWdyYW0uanNvbg==/)
+
+### Love Quest (46 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/love-quest_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2xvdmUtcXVlc3RfdGVsZWdyYW0uanNvbg==/)
+
+### MILF Hunting In Another World (159 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/milf-hunting-in-another-world_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbGYtaHVudGluZy1pbi1hbm90aGVyLXdvcmxkX3RlbGVncmFtLmpzb24=/)
+
+### Mind Control (57 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/mind-control_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbmQtY29udHJvbF90ZWxlZ3JhbS5qc29u/)
+
+### Mom and Daughter’s Rural Return (8 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/mom-and-daughters-rural-return_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21vbS1hbmQtZGF1Z2h0ZXJzLXJ1cmFsLXJldHVybl90ZWxlZ3JhbS5qc29u/)
+
+### My Girlfriend Was Already Fully Trained (53 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/my-girlfriend-was-already-fully-trained_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL215LWdpcmxmcmllbmQtd2FzLWFscmVhZHktZnVsbHktdHJhaW5lZF90ZWxlZ3JhbS5qc29u/)
+
+### My Ideal Type is My Friend’s Mom (23 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/my-ideal-type-is-my-friends-mom_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL215LWlkZWFsLXR5cGUtaXMtbXktZnJpZW5kcy1tb21fdGVsZWdyYW0uanNvbg==/)
+
+### New Town Massage (39 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/new-town-massage_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL25ldy10b3duLW1hc3NhZ2VfdGVsZWdyYW0uanNvbg==/)
+
+### Not Interested (74 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/not-interested_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL25vdC1pbnRlcmVzdGVkX3RlbGVncmFtLmpzb24=/)
+
+### Oh’Hara (20 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/ohhara_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL29oaGFyYV90ZWxlZ3JhbS5qc29u/)
+
+### Perfect Half (222 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/perfect-half-eng_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3BlcmZlY3QtaGFsZi1lbmdfdGVsZWdyYW0uanNvbg==/)
+
+### Performance (Sex) Report (59 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/performance-sex-report_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3BlcmZvcm1hbmNlLXNleC1yZXBvcnRfdGVsZWdyYW0uanNvbg==/)
+
+### Pure Perverted Love (35 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/pure-perverted-love_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3B1cmUtcGVydmVydGVkLWxvdmVfdGVsZWdyYW0uanNvbg==/)
+
+### Rooftop Sex King (95 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/rooftop-sex-king_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3Jvb2Z0b3Atc2V4LWtpbmdfdGVsZWdyYW0uanNvbg==/)
+
+### Scumbag (32 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/scumbag_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3NjdW1iYWdfdGVsZWdyYW0uanNvbg==/)
+
+### Secret: No Disclosure (15 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/secret-no-disclosure_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3NlY3JldC1uby1kaXNjbG9zdXJlX3RlbGVncmFtLmpzb24=/)
+
+### Slave Code (35 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/slave-code_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3NsYXZlLWNvZGVfdGVsZWdyYW0uanNvbg==/)
+
+### Sticky Rangers (8 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/sticky-rangers_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3N0aWNreS1yYW5nZXJzX3RlbGVncmFtLmpzb24=/)
+
+### Taming My Stepsister (42 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/taming-my-stepsister_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3RhbWluZy1teS1zdGVwc2lzdGVyX3RlbGVncmFtLmpzb24=/)
+
+### The Hottie’s Good at Football (91 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/the-hotties-good-at-football_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3RoZS1ob3R0aWVzLWdvb2QtYXQtZm9vdGJhbGxfdGVsZWdyYW0uanNvbg==/)
+
+### TS Punishment (11 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/ts-punishment_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3RzLXB1bmlzaG1lbnRfdGVsZWdyYW0uanNvbg==/)
+
+### Wireless Onahole (136 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/wireless-onahole_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3dpcmVsZXNzLW9uYWhvbGVfdGVsZWdyYW0uanNvbg==/)
+
+### You Won’t Break Me (66 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/you-wont-break-me_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3lvdS13b250LWJyZWFrLW1lX3RlbGVncmFtLmpzb24=/)
