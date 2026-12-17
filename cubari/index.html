@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo Cubari — Minhas Séries</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181c26;
+      --border: #2a3142;
+      --text: #eef2ff;
+      --muted: #9aa4bf;
+      --accent: #4f8cff;
+      --accent-hover: #3673e8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      max-width: 1120px;
+      margin: 0 auto 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+    }
+    #search {
+      width: 100%;
+      max-width: 340px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      display: flex;
+      gap: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      align-items: flex-start;
+    }
+    .cover {
+      width: 92px;
+      height: 132px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+      background: #10131b;
+    }
+    .placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      border: 1px dashed var(--border);
+    }
+    .content {
+      flex: 1;
+      min-width: 0;
+    }
+    .content h2 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      line-height: 1.3;
+    }
+    .meta {
+      margin: 0 0 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .desc {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .link-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .link-box input {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #10131b;
+      color: var(--text);
+      font-size: 0.78rem;
+    }
+    button, .btn-open {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+    button {
+      background: #283044;
+      color: var(--text);
+    }
+    button:hover {
+      background: #35405b;
+    }
+    .btn-open {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-open:hover {
+      background: var(--accent-hover);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Catálogo Cubari</h1>
+    <input id="search" type="search" placeholder="Filtrar série pelo nome..." oninput="filterCards()" />
+  </header>
+  <main class="grid" id="catalogGrid">
+      <article class="card">
+        <img class="cover" src="https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAxUHayPth0Ax9q0mlylrkSeyuut6hHQAAu0fAALbAiFFT6L82pbBpdQ9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126" alt="Capa de A ex-ciclista bronzeada quer fazer uma gravação de sexo exibicionista com seu ex-senpai virgem" loading="lazy" />
+        <div class="content">
+          <h2>A ex-ciclista bronzeada quer fazer uma gravação de sexo exibicionista com seu ex-senpai virgem</h2>
+          <p class="meta">Capítulos: <strong>1</strong></p>
+          <p class="desc">Sinopse: Hazuki-chan quer realizar mais dos seus fetiches exibicionismo ao ar livre. E agora conta com o seu Senpai para realizar esse sonho e gravar. Comissão de traduções? Você pode pedir uma aqui! Sugestão de packs? Participe do nosso discord clicando aqui!</p>
+          <div class="link-box">
+            <input type="text" readonly value="https://cubari.moe/read/gist/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvbWFpbi9jdWJhcmkvc2VyaWVzL2EtZXgtY2ljbGlzdGEtYnJvbnplYWRhLXF1ZXItZmF6ZXItdW1hLWdyYXZhY2FvLWRlLXNleG8tZXhpYmljaW9uaXN0YS1jb20tc2V1LWV4LXNlbnBhaS12aXJnZW0uanNvbg==/" onclick="this.select();" aria-label="Link Cubari de A ex-ciclista bronzeada quer fazer uma gravação de sexo exibicionista com seu ex-senpai virgem" />
+            <button type="button" onclick="copyLink(this, 'https://cubari.moe/read/gist/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvbWFpbi9jdWJhcmkvc2VyaWVzL2EtZXgtY2ljbGlzdGEtYnJvbnplYWRhLXF1ZXItZmF6ZXItdW1hLWdyYXZhY2FvLWRlLXNleG8tZXhpYmljaW9uaXN0YS1jb20tc2V1LWV4LXNlbnBhaS12aXJnZW0uanNvbg==/')">Copiar</button>
+            <a class="btn-open" href="https://cubari.moe/read/gist/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvbWFpbi9jdWJhcmkvc2VyaWVzL2EtZXgtY2ljbGlzdGEtYnJvbnplYWRhLXF1ZXItZmF6ZXItdW1hLWdyYXZhY2FvLWRlLXNleG8tZXhpYmljaW9uaXN0YS1jb20tc2V1LWV4LXNlbnBhaS12aXJnZW0uanNvbg==/" target="_blank" rel="noopener noreferrer">Abrir no Cubari</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img class="cover" src="https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAxUHayPt6D1WLFEWLMBNwiZIknV1Y5EAAjcgAALbAiFFuvGaeyhx9lc9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126" alt="Capa de Garota alta do atletismo quer beber o esperma do seu calouro" loading="lazy" />
+        <div class="content">
+          <h2>Garota alta do atletismo quer beber o esperma do seu calouro</h2>
+          <p class="meta">Capítulos: <strong>1</strong></p>
+          <p class="desc">Sinopse: Hazuki não está conseguindo melhorar o seu tempo na corrida, e ela acredita que é por falta de proteína. Então, ela vai atrás da melhor proteína que tem acesso, diretamente do seu calouro. Comissão de traduções? Você pode pedir uma aqui! Sugestão de packs? Participe do nosso discord clicando aqui!</p>
+          <div class="link-box">
+            <input type="text" readonly value="https://cubari.moe/read/gist/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvbWFpbi9jdWJhcmkvc2VyaWVzL2dhcm90YS1hbHRhLWRvLWF0bGV0aXNtby1xdWVyLWJlYmVyLW8tZXNwZXJtYS1kby1zZXUtY2Fsb3Vyby5qc29u/" onclick="this.select();" aria-label="Link Cubari de Garota alta do atletismo quer beber o esperma do seu calouro" />
+            <button type="button" onclick="copyLink(this, 'https://cubari.moe/read/gist/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvbWFpbi9jdWJhcmkvc2VyaWVzL2dhcm90YS1hbHRhLWRvLWF0bGV0aXNtby1xdWVyLWJlYmVyLW8tZXNwZXJtYS1kby1zZXUtY2Fsb3Vyby5qc29u/')">Copiar</button>
+            <a class="btn-open" href="https://cubari.moe/read/gist/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvbWFpbi9jdWJhcmkvc2VyaWVzL2dhcm90YS1hbHRhLWRvLWF0bGV0aXNtby1xdWVyLWJlYmVyLW8tZXNwZXJtYS1kby1zZXUtY2Fsb3Vyby5qc29u/" target="_blank" rel="noopener noreferrer">Abrir no Cubari</a>
+          </div>
+        </div>
+      </article>
+  </main>
+  <script>
+    function copyLink(btn, url) {
+      navigator.clipboard.writeText(url).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = "Copiado!";
+        setTimeout(() => btn.textContent = prev, 1500);
+      }).catch(() => {});
+    }
+    function filterCards() {
+      const q = document.getElementById("search").value.toLowerCase().trim();
+      document.querySelectorAll("#catalogGrid .card").forEach(card => {
+        const title = card.querySelector("h2").textContent.toLowerCase();
+        card.style.display = title.includes(q) ? "" : "none";
+      });
+    }
+  </script>
+</body>
+</html>
