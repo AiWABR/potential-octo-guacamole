@@ -1,6 +1,6 @@
 # 📚 Links de Mangás (Cubari / Komikku / Kototoro)
 
-> Última atualização: `2026-12-17 13:28:51` | Total de mangás: **42**
+> Última atualização: `2026-12-17 14:51:39` | Total de mangás: **46**
 
 Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari** do Komikku/Kototoro.
 
@@ -22,9 +22,17 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/banging-my-way-through-sexpedia_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2JhbmdpbmctbXktd2F5LXRocm91Z2gtc2V4cGVkaWFfdGVsZWdyYW0uanNvbg==/)
 
+### Big Shot! (7 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/big-shot_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2JpZy1zaG90X3RlbGVncmFtLmpzb24=/)
+
 ### Campus Confessions (40 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/campus-confessions_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NhbXB1cy1jb25mZXNzaW9uc190ZWxlZ3JhbS5qc29u/)
+
+### Capitalist Harem (24 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/capitalist-harem_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NhcGl0YWxpc3QtaGFyZW1fdGVsZWdyYW0uanNvbg==/)
 
 ### College Grades Skyrocketing (Uncensored) (71 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/college-grades-skyrocketing-uncensored_telegram.json`
@@ -46,6 +54,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/gear-thats-way-too-good_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dlYXItdGhhdHMtd2F5LXRvby1nb29kX3RlbGVncmFtLmpzb24=/)
 
+### Get Out! (22 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/get-out_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dldC1vdXRfdGVsZWdyYW0uanNvbg==/)
+
 ### How to Make Love in a Fantasy World (77 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/how-to-make-love-in-a-fantasy-world_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2hvdy10by1tYWtlLWxvdmUtaW4tYS1mYW50YXN5LXdvcmxkX3RlbGVncmFtLmpzb24=/)
@@ -65,6 +77,10 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 ### KinkFolder.ZIP (40 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/kinkfolderzip_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2tpbmtmb2xkZXJ6aXBfdGVsZWdyYW0uanNvbg==/)
+
+### Living with My Teacher! (20 caps)
+- **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/living-with-my-teacher_telegram.json`
+- **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2xpdmluZy13aXRoLW15LXRlYWNoZXJfdGVsZWdyYW0uanNvbg==/)
 
 ### Love and Risk (22 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/love-and-risk_telegram.json`
