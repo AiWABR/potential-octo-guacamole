@@ -1,6 +1,6 @@
 # 📚 Links de Mangás (Cubari / Komikku / Kototoro)
 
-> Última atualização: `2026-12-17 23:40:48` | Total de mangás: **49**
+> Última atualização: `2026-12-18 00:30:12` | Total de mangás: **49**
 
 Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari** do Komikku/Kototoro.
 
@@ -38,7 +38,7 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/college-grades-skyrocketing-uncensored_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2NvbGxlZ2UtZ3JhZGVzLXNreXJvY2tldGluZy11bmNlbnNvcmVkX3RlbGVncmFtLmpzb24=/)
 
-### Dirty Talk (82 caps)
+### Dirty Talk (83 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/dirty-talk_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2RpcnR5LXRhbGtfdGVsZWdyYW0uanNvbg==/)
 
@@ -58,11 +58,11 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/gear-thats-way-too-good_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dlYXItdGhhdHMtd2F5LXRvby1nb29kX3RlbGVncmFtLmpzb24=/)
 
-### Get Out! (22 caps)
+### Get Out! (23 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/get-out_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dldC1vdXRfdGVsZWdyYW0uanNvbg==/)
 
-### Glorious Homecoming (80 caps)
+### Glorious Homecoming (83 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/glorious-homecoming_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2dsb3Jpb3VzLWhvbWVjb21pbmdfdGVsZWdyYW0uanNvbg==/)
 
@@ -106,7 +106,7 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/magical-girl-wife_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21hZ2ljYWwtZ2lybC13aWZlX3RlbGVncmFtLmpzb24=/)
 
-### MILF Exchange Plan (101 caps)
+### MILF Exchange Plan (102 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/milf-exchange-plan_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbGYtZXhjaGFuZ2UtcGxhbl90ZWxlZ3JhbS5qc29u/)
 
@@ -118,7 +118,7 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/mind-control_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21pbmQtY29udHJvbF90ZWxlZ3JhbS5qc29u/)
 
-### Mom and Daughter’s Rural Return (8 caps)
+### Mom and Daughter’s Rural Return (9 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/mom-and-daughters-rural-return_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL21vbS1hbmQtZGF1Z2h0ZXJzLXJ1cmFsLXJldHVybl90ZWxlZ3JhbS5qc29u/)
 
@@ -154,7 +154,7 @@ Use o **Link RAW** para adicionar cada mangá individualmente na fonte **Cubari*
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/perfect-half-eng_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3BlcmZlY3QtaGFsZi1lbmdfdGVsZWdyYW0uanNvbg==/)
 
-### Performance (Sex) Report (59 caps)
+### Performance (Sex) Report (60 caps)
 - **RAW (Komikku/Kototoro):** `https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/performance-sex-report_telegram.json`
 - **Abrir no navegador:** [Cubari Web](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL3BlcmZvcm1hbmNlLXNleC1yZXBvcnRfdGVsZWdyYW0uanNvbg==/)
 
