@@ -1,9 +1,10 @@
 # Biblioteca de Mangás
 
-6 séries · atualizado em 18/12/2026
+7 séries · atualizado em 19/12/2026
 
 | Série | Capítulos | Ler | JSON | Busca no app (Komikku/Mihon/Kototoro) |
 |---|---:|---|---|---|
+| A Irmã Mais Velha da Minha Namorada, É Uma Peituda Cheia de Tesão | 2 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9hLWlybWEtbWFpcy12ZWxoYS1kYS1taW5oYS1uYW1vcmFkYS1lLXVtYS1wZWl0dWRhLWNoZWlhLWRlLXRlc2FvLmpzb24) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/a-irma-mais-velha-da-minha-namorada-e-uma-peituda-cheia-de-tesao.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9hLWlybWEtbWFpcy12ZWxoYS1kYS1taW5oYS1uYW1vcmFkYS1lLXVtYS1wZWl0dWRhLWNoZWlhLWRlLXRlc2FvLmpzb24` |
 | Com Essa Cara, Você Quer Conquistar Alguém? | 3 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9jb20tZXNzYS1jYXJhLXZvY2UtcXVlci1jb25xdWlzdGFyLWFsZ3VlbS5qc29u) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/com-essa-cara-voce-quer-conquistar-alguem.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9jb20tZXNzYS1jYXJhLXZvY2UtcXVlci1jb25xdWlzdGFyLWFsZ3VlbS5qc29u` |
 | Immoral Ties | 3 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9pbW1vcmFsLXRpZXMuanNvbg) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/immoral-ties.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9pbW1vcmFsLXRpZXMuanNvbg` |
 | Samejima-san wa Choro Sugiru | 1 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9zYW1lamltYS1zYW4td2EtY2hvcm8tc3VnaXJ1Lmpzb24) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/samejima-san-wa-choro-sugiru.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9zYW1lamltYS1zYW4td2EtY2hvcm8tc3VnaXJ1Lmpzb24` |
