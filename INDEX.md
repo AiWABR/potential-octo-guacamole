@@ -1,6 +1,6 @@
 # Biblioteca de Mangás
 
-14 séries · atualizado em 20/12/2026
+15 séries · atualizado em 20/12/2026
 
 | Série | Capítulos | Ler | JSON | Busca no app (Komikku/Mihon/Kototoro) |
 |---|---:|---|---|---|
@@ -18,3 +18,4 @@
 | Se Eu Quiser Ser Namorado Dela, Preciso Me Enturmar Com as Amigas Dela | 2 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9zZS1ldS1xdWlzZXItc2VyLW5hbW9yYWRvLWRlbGEtcHJlY2lzby1tZS1lbnR1cm1hci1jb20tYXMtYW1pZ2FzLWRlbGEuanNvbg) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/se-eu-quiser-ser-namorado-dela-preciso-me-enturmar-com-as-amigas-dela.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9zZS1ldS1xdWlzZXItc2VyLW5hbW9yYWRvLWRlbGEtcHJlY2lzby1tZS1lbnR1cm1hci1jb20tYXMtYW1pZ2FzLWRlbGEuanNvbg` |
 | Shinchou 175cm no Rikujou Joshi wa Kouhai Danshi no Seishi o Chitsu ni Tameta mama Hashiritai | 1 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9nYXJvdGEtYWx0YS1kby1hdGxldGlzbW8tcXVlci1vLWVzcGVybWEtZG8tc2V1LWNhbG91cm8tZW0tc3UtM2RiYzc5Lmpzb24) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/garota-alta-do-atletismo-quer-o-esperma-do-seu-calouro-em-su-3dbc79.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9nYXJvdGEtYWx0YS1kby1hdGxldGlzbW8tcXVlci1vLWVzcGVybWEtZG8tc2V1LWNhbG91cm8tZW0tc3UtM2RiYzc5Lmpzb24` |
 | Shinchou 175cm no Rikujou Shoujo wa Kouhai Danshi no Seishi o Nomitagaru | 1 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9nYXJvdGEtYWx0YS1kby1hdGxldGlzbW8tcXVlci1iZWJlci1vLWVzcGVybWEtZG8tc2V1LWNhbG91cm8uanNvbg) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/garota-alta-do-atletismo-quer-beber-o-esperma-do-seu-calouro.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9nYXJvdGEtYWx0YS1kby1hdGxldGlzbW8tcXVlci1iZWJlci1vLWVzcGVybWEtZG8tc2V1LWNhbG91cm8uanNvbg` |
+| Sweethearts | 10 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9zd2VldGhlYXJ0cy5qc29u) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/sweethearts.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9zd2VldGhlYXJ0cy5qc29u` |
