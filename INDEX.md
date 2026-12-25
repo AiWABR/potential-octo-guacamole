@@ -1,6 +1,6 @@
 # Biblioteca de Mangás
 
-28 séries · atualizado em 25/12/2026
+29 séries · atualizado em 25/12/2026
 
 | Série | Capítulos | Ler | JSON | Busca no app (Komikku/Mihon/Kototoro) |
 |---|---:|---|---|---|
@@ -32,3 +32,4 @@
 | The Bully In-Charge | 1 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS90aGUtYnVsbHktaW4tY2hhcmdlLmpzb24) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/the-bully-in-charge.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS90aGUtYnVsbHktaW4tY2hhcmdlLmpzb24` |
 | The Forgotten Field | 44 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9vLWNhbXBvLWVzcXVlY2lkby5qc29u) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/o-campo-esquecido.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9vLWNhbXBvLWVzcXVlY2lkby5qc29u` |
 | The Girl I Hated | 1 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS90aGUtZ2lybC1pLWhhdGVkLmpzb24) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/the-girl-i-hated.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS90aGUtZ2lybC1pLWhhdGVkLmpzb24` |
+| The Nerd Formula (Uncensored) | 46 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS90aGUtbmVyZC1mb3JtdWxhLXVuY2Vuc29yZWQuanNvbg) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/the-nerd-formula-uncensored.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS90aGUtbmVyZC1mb3JtdWxhLXVuY2Vuc29yZWQuanNvbg` |
