@@ -255,6 +255,48 @@
         ]
       },
       "last_updated": "1798243503"
+    },
+    "7": {
+      "title": "Capítulo 7",
+      "groups": {
+        "AiWABR": [
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjshrLwS9amVgO3hFB5xOjqjaqPAEjAACdBEAAnuXeUWhj_Fv9ujcWj0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjslrLwTAnHhTha-RvCJ1_iAQUTQXrQACdREAAnuXeUX-4dHvrHRVgT0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjsprLwTD8z37oAMKrjpn5X7DaCjXawACdhEAAnuXeUX7hNsTK_ZJwT0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjstrLwTHRAtQMEMdFpwvv46boObyWwACdxEAAnuXeUXBB0KmuGPjQD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjsxrLwTKZhjmlaGxe2NSbD_sVaZcigACeBEAAnuXeUXY5euW8_bTAj0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjs1rLwTN0cq0SIgiYgEfO-1pBdFY_gACeREAAnuXeUWok5a2xzRAyj0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjs5rLwTQqk-sC5nGXCnh18RLMK7SAgACehEAAnuXeUX715_TRprQbD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjs9rLwTU7bylTJERI616hTVDDcEIuAACexEAAnuXeUXklcHyXljhWz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtBrLwTXLvu1gw0V8s05SfGkiG0stAACfBEAAnuXeUW1DnuVGablOz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtFrLwTa0H0iojxfzBJFlIIcYh-yXAACfREAAnuXeUXJwWPNTnOpCD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtJrLwTdEPjZHi__wNbYcCAC6kEpAQACfhEAAnuXeUX3vv6ykm-awD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtNrLwTgt5_OPj1aD-uFiQd1UhZD_QACfxEAAnuXeUVqFYAdJ9_SJz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtRrLwTkKnpLmdP7n_mKbr1N9k45eAACgBEAAnuXeUUNcFKDO6wxYD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtVrLwTn_fUI7MfVMxczakBJE2-jpwACgREAAnuXeUX-CiQwfBrrtT0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtZrLwTqhBaazGTt9KOHZmgI1O11WgACghEAAnuXeUWG7besxWryST0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtdrLwTuCzrf4DpUvB51GCl8Z23JHQACgxEAAnuXeUX70VFTb57qzz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjthrLwTxCG4VRcmsjo1wkDzG76QYJAAChBEAAnuXeUUYSrVZhNSI7z0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtlrLwT1JyL5CENtNp9RCMxNOzZh2wAChREAAnuXeUV96xHi42yZZD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtprLwT4e7hnoDku01oi8f3MPVYYUwAChhEAAnuXeUULX6b8OwmILj0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjttrLwT7N3ucGQYx-JOu8EzqcCJDQgAChxEAAnuXeUX5CXjBH5OZnz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjtxrLwT-DDRJp2_bNsfNmRIPU93_VQACiBEAAnuXeUWXFnhQFZyE_T0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjt1rLwUCJL_A7exymUVydo-GVt_XOwACiREAAnuXeUV5rN7kbKKLeT0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjt5rLwUFW9A9B2ePe3S6QbEe27QiswACihEAAnuXeUXVihP7K0-trj0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjt9rLwUITpX2OT7OdNKt4N6cfZBlOgACixEAAnuXeUUeEKHubv_BVz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuBrLwULaRD6JXiCIGJRcdjtWGhlBAACjBEAAnuXeUXc1XY1hDMqPT0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuFrLwUPnHs0PFpGMVsCFP1hcUWZ-gACjREAAnuXeUWlOVYyvYyYgz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuJrLwUShWiKHZtBUQQraDiZnYfeqgACjhEAAnuXeUVq_NNAGNQKpD0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuNrLwUVgJGjRjScbWw6gyi8b9eyTAACjxEAAnuXeUV8vrpcCngI8z0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuRrLwUYKbF8dqTK5VZa0X_emWNcsgACkBEAAnuXeUXun5ZwWy2ZVj0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuVrLwUc83K5MxWoGci2pA7ChbXVHAACkREAAnuXeUUUOnO9pKSO6D0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuZrLwUfRqQsmRrBSljOJRz5nAX5zwACkhEAAnuXeUVDpcOYleaI_D0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjudrLwUiZILbKomlgYjOSkKhx0_qugACkxEAAnuXeUWQZ1teRJwvgz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjuhrLwUmd_6kL8gUigr0MH6J0j-D5QAClBEAAnuXeUWhQtKKCnKbJz0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQACjulrLwUoa5JXEBHOPTvEwO6TVmeSnQAClREAAnuXeUUtkCwSZ32FWT0E?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126"
+        ]
+      },
+      "last_updated": "1798243625"
     }
   }
 }
