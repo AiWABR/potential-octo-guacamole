@@ -1,10 +1,9 @@
 # Biblioteca de Mangás
 
-47 séries · atualizado em 29/12/2026
+46 séries · atualizado em 29/12/2026
 
 | Série | Capítulos | Ler | JSON | Busca no app (Komikku/Mihon/Kototoro) |
 |---|---:|---|---|---|
-| 0 CONVERTER | 1 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS8wLWNvbnZlcnRlci5qc29u) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/0-converter.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS8wLWNvbnZlcnRlci5qc29u` |
 | 3XLOVE (Uncensored) | 72 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS8zeGxvdmUtdW5jZW5zb3JlZC5qc29u) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/3xlove-uncensored.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS8zeGxvdmUtdW5jZW5zb3JlZC5qc29u` |
 | A Garota Que é Ruim em se Expressar | 8 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9hLWdhcm90YS1xdWUtZS1ydWltLWVtLXNlLWV4cHJlc3Nhci5qc29u) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/a-garota-que-e-ruim-em-se-expressar.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9hLWdhcm90YS1xdWUtZS1ydWltLWVtLXNlLWV4cHJlc3Nhci5qc29u` |
 | A Regra de Ouro da Serim | 27 | [Cubari](https://cubari.moe/read/gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9hLXJlZ3JhLWRlLW91cm8tZGEtc2VyaW0uanNvbg) | [JSON](https://raw.githubusercontent.com/AiWABR/potential-octo-guacamole/main/cubari/a-regra-de-ouro-da-serim.json) | `cubari:gist/cmF3L0FpV0FCUi9wb3RlbnRpYWwtb2N0by1ndWFjYW1vbGUvcmVmcy9oZWFkcy9tYWluL2N1YmFyaS9hLXJlZ3JhLWRlLW91cm8tZGEtc2VyaW0uanNvbg` |
