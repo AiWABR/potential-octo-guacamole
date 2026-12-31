@@ -1,15 +1,15 @@
 {
     "title": "Noipa-chan wa Abunai!",
-    "description": "",
-    "artist": "",
-    "author": "",
-    "cover": "",
+    "description": "At school, no one seems to care what transfer student Noipa-chan wears. In fact, they don't even seem to notice her existence, except for one person. Yuu is the only one who wonders what's going on with that girl.",
+    "artist": "Hizuki Akira",
+    "author": "Hizuki Akira",
+    "cover": "https://files.catbox.moe/dcqf1x.jpg",
     "chapters": {
-        "00": {
+        "0": {
             "title": "Capítulo 00",
-            "last_updated": "1798665629",
+            "last_updated": "1798677780",
             "groups": {
-                "": [
+                "AiWABR": [
                     "https://files.catbox.moe/ok0hy9.webp",
                     "https://files.catbox.moe/rasgl1.webp",
                     "https://files.catbox.moe/nbm3k7.webp",
@@ -33,7 +33,7 @@
                 ]
             }
         },
-        "01": {
+        "1": {
             "title": "Capítulo 01",
             "last_updated": "1798665629",
             "groups": {
@@ -61,7 +61,7 @@
                 ]
             }
         },
-        "02": {
+        "2": {
             "title": "Capítulo 02",
             "last_updated": "1798665629",
             "groups": {
@@ -89,6 +89,35 @@
                     "https://files.catbox.moe/6ezf8z.webp",
                     "https://files.catbox.moe/h30oc4.webp",
                     "https://files.catbox.moe/eutksc.webp"
+                ]
+            }
+        },
+        "3": {
+            "title": "Capítulo 03",
+            "last_updated": "1798678043",
+            "groups": {
+                "AiWABR": [
+                    "https://files.catbox.moe/6va2en.webp",
+                    "https://files.catbox.moe/nbm3k7.webp",
+                    "https://files.catbox.moe/9ty9ob.webp",
+                    "https://files.catbox.moe/tc5lj5.webp",
+                    "https://files.catbox.moe/2uxbf6.webp",
+                    "https://files.catbox.moe/hulspj.webp",
+                    "https://files.catbox.moe/7q28ch.webp",
+                    "https://files.catbox.moe/dhu828.webp",
+                    "https://files.catbox.moe/p8l1dr.webp",
+                    "https://files.catbox.moe/ttazy6.webp",
+                    "https://files.catbox.moe/mjmnx9.webp",
+                    "https://files.catbox.moe/c1wag3.webp",
+                    "https://files.catbox.moe/lvv6w3.webp",
+                    "https://files.catbox.moe/iisofd.webp",
+                    "https://files.catbox.moe/b3f4yb.webp",
+                    "https://files.catbox.moe/q1cjxn.webp",
+                    "https://files.catbox.moe/94n5u1.webp",
+                    "https://files.catbox.moe/bxsmjq.webp",
+                    "https://files.catbox.moe/e0h3th.webp",
+                    "https://files.catbox.moe/gppqy8.webp",
+                    "https://files.catbox.moe/7qjefz.webp"
                 ]
             }
         }
