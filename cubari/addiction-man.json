@@ -32,6 +32,33 @@
         ]
       },
       "last_updated": "1798868192"
+    },
+    "2": {
+      "title": "Capítulo 2",
+      "groups": {
+        "AiWABR": [
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoOaziM8cw7ToBcXjDDGqQYKNoBkewAAkIVAAISjMlFyviwz12fHBs9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoPaziM9GPytGClVXoQf3kvhzKpNh4AAkMVAAISjMlF_i4V8braxGI9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoQaziM90wy7f3wH3a_CSr9s3KCAg8AAkQVAAISjMlFgpFkZu2_DSQ9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoRaziM-iSiCosqAci4Y8dqr627hFwAAkUVAAISjMlFf4vDaSuwLps9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoSaziM_cqCAAEyUfi3Mjq1_OWZNJ0yAAJGFQACEozJRYs1t5hUH8VpPQQ?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoTaziNAAH3wBcQinObvUq2fxgClSIJAAJHFQACEozJReWaNOeBBMJ7PQQ?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoUaziNA62pgGnzVJF_w9O91bvH9M8AAkgVAAISjMlFPqUux7kDUmE9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoVaziNBkKQMBMDxGHwSS_6sco-ShkAAkkVAAISjMlFk2tv7mqtvDQ9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoWaziNCdaAP3xfqiUOai0g-zhUwFIAAkoVAAISjMlFGp1ccKukQik9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoXaziNDMO-JrbMQj0bucCUUrrBPzUAAksVAAISjMlFc1BP_xZhAsU9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoYaziND7sGVsjpm4m6FYd814W_HpgAAkwVAAISjMlF4uQEhtVjgho9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoZaziNEkh4WM3RC8ruhxBVKVlM_lUAAk0VAAISjMlFVIc09bHqFqg9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoaaziNFV1w1cJD1n4_5Z8bn2SyRzkAAk4VAAISjMlF0Q7ILW1nLho9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqobaziNGCBXvdhskA6fCLXEMKm5tk4AAk8VAAISjMlFNSkz2jbAnp09BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqocaziNG4quYu-N0p1GzME4eRI7J9gAAlAVAAISjMlFIryk3vDxxKM9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqodaziNHg_smTRbONwOoMZMsx9Yp_0AAlEVAAISjMlFoN0Lie_UzA89BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqoeaziNIa5uO4xURXypzzqGL083uOsAAlIVAAISjMlFRDIscRAu82k9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqofaziNJPeWig9EJrznW1uJBa5whmgAAlMVAAISjMlFvi-kjuIlcRg9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAqogaziNJiMustxM548RzbrAiTleClcAAlQVAAISjMlFRsPawka_NaA9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126"
+        ]
+      },
+      "last_updated": "1798868262"
     }
   }
 }
