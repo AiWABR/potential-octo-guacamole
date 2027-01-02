@@ -495,6 +495,33 @@
         ]
       },
       "last_updated": "1798900852"
+    },
+    "19": {
+      "title": "Capítulo 19",
+      "groups": {
+        "AiWABR": [
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsftazkMiIMlQWUPieqPmcAcnHs-VskAAk4zAAISjMlF2tGNM1S4mdc9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsfuazkMjdao7T3DAaHf0tvbkVA0YeQAAk8zAAISjMlFE0r6yR1KwSM9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsfvazkMkhKmvHdmH1mutEeNO3AshUgAAlAzAAISjMlF5eUl9FPFY-89BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsfwazkMmKS7lWIEmLBgOKipdVqRKoYAAlEzAAISjMlF_T4uSGNVGCU9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsfxazkMnimHnQTw3N9pqi5s5m9bdC8AAlIzAAISjMlFhrFW9-r_EFc9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsfyazkMo_6cUMeceu5grQUSuqQBAjEAAlMzAAISjMlFpNowu-gbyu89BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsfzazkMqXKgawY4mgfXi4GLGxv66tAAAlQzAAISjMlFp_TdEhPgWoM9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf0azkMri8G6sSEbVS9FHjVsOOHYpkAAlUzAAISjMlF2TlCfpahnqM9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf1azkMtKqU0SsPxeYyO5JLPj-uz5MAAlYzAAISjMlF5iEbrRveNyU9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf2azkMudeRyGgcrSHqfjHAU1Al1BUAAlczAAISjMlFWsRONqw2DTQ9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf3azkMv_hnllWpb6LdQVIbRQOmv-8AAlgzAAISjMlFquv2Blsh3cY9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf4azkMwwYNsWV-1UqJO4na58VBCT8AAlkzAAISjMlFyuvUPVJ7xhU9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf5azkMyQyzHQjcQ7ysiefFvtoL_7AAAlozAAISjMlF1jR7s7V8Wew9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf6azkMz6AtXDayQue0vUeedr-9QEkAAlszAAISjMlFWLPgfPqVqPo9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf7azkM1GaGMVAv55Ep2nKth2nQkpgAAlwzAAISjMlFxfHrXg-VP5U9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf8azkM2ZLfvxAXfKTVgITok3yMYRsAAl0zAAISjMlFMv2I5fOyVbI9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf9azkM3r2aogcRT2jUmOyBw7P1zrkAAl4zAAISjMlFOxL1MkD115k9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf-azkM5IStOn0oeNk5U5Hv8CpVKhoAAl8zAAISjMlFg4C0YSJ5qXg9BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126",
+          "https://cubari-tg-proxy.carlosdunha5.workers.dev/file/BQACAgEAAyEGAAMBXm3BAQABAsf_azkM6NVWlVuSEsCJKf9RNsDs2P0AAmAzAAISjMlFbmxqa-Ov4h89BA?key=81p223Vp8jXaNNJwYpzz3uhucs3jcpYPwwQq2nLOf414e126"
+        ]
+      },
+      "last_updated": "1798900968"
     }
   }
 }
